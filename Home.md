@@ -4,13 +4,13 @@ So it's been rumoured that htis is my first c application since 1998. While that
 
 ### No Poll Testing Server: noptd
 
-    Opens a connection on the address and port and receives messages
-        To start 
+Opens a connection on the address and port and receives messages. To start: 
+
 `./noptd <ipaddress> <port>`
 
 ### No Poll Testing Client: noptc
+The client only sends one quick message. First implementation. To start:
 
-    The client only sends one quick message. First implementaion
-        `To start ./notpc`
+        `./notpc`
 
 
