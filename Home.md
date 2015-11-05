@@ -11,6 +11,6 @@ Opens a connection on the address and port and receives messages. To start:
 ### No Poll Testing Client: noptc
 The client only sends one quick message. First implementation. To start:
 
-        `./notpc`
+`./notpc`
 
 
